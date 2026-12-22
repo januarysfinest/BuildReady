@@ -1,0 +1,630 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>BuildReady | Build Your First Gaming PC</title>
+
+    <!-- Bootstrap -->
+    <link rel="stylesheet" href="bootstrap/bootstrap.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Progressive Web App -->
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#0B1120">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+        <div class="container">
+
+            <a class="navbar-brand" href="#home">BuildReady</a>
+
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbarMenu"
+                aria-controls="navbarMenu"
+                aria-expanded="false"
+                aria-label="Toggle navigation">
+
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarMenu">
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#home">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#getting-started">
+                            Getting Started
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#tutorial">Tutorial</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#practice">Practice</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#resources">Resources</a>
+                    </li>
+
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+
+        <!-- Home Section -->
+        <section id="home" class="hero">
+
+            <div class="container text-center">
+
+                <p class="hero-label">BEGINNER'S PC BUILDING GUIDE</p>
+
+                <h1>Build Your First Gaming PC</h1>
+
+                <p>
+                    Learn how to select components, assemble your
+                    computer, and successfully complete your first
+                    gaming PC build.
+                </p>
+
+                <a href="#getting-started" class="btn btn-primary">
+                    Start Building
+                </a>
+
+                <a href="#practice" class="btn btn-outline-light">
+                    Test Your Knowledge
+                </a>
+
+            </div>
+
+        </section>
+
+        <!-- Getting Started Section -->
+        <section id="getting-started" class="container py-5">
+
+            <h2>Getting Started</h2>
+
+            <p>
+                Before building your gaming PC, familiarize yourself
+                with the essential components and their functions.
+            </p>
+
+            <div class="row g-4">
+
+                <!-- CPU -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="component-card">
+                        <h3>CPU</h3>
+                        <p>
+                            The Central Processing Unit executes
+                            instructions and performs calculations.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- GPU -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="component-card">
+                        <h3>GPU</h3>
+                        <p>
+                            The Graphics Processing Unit renders
+                            images, animations and video game graphics.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Motherboard -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="component-card">
+                        <h3>Motherboard</h3>
+                        <p>
+                            Connects the computer's components and
+                            allows them to communicate.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- RAM -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="component-card">
+                        <h3>RAM</h3>
+                        <p>
+                            Temporarily stores information that
+                            running applications need to access.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Storage -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="component-card">
+                        <h3>SSD</h3>
+                        <p>
+                            Stores your operating system, games,
+                            applications and personal files.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Power Supply -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="component-card">
+                        <h3>PSU</h3>
+                        <p>
+                            Converts electricity into usable power
+                            for your computer's components.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Computer Case -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="component-card">
+                        <h3>PC Case</h3>
+                        <p>
+                            Houses and protects your components
+                            while supporting proper airflow.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- CPU Cooler -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="component-card">
+                        <h3>CPU Cooler</h3>
+                        <p>
+                            Removes heat from the processor to
+                            maintain appropriate operating temperatures.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Required Tools -->
+            <div class="tools-box mt-5">
+
+                <h3>Tools and Preparation</h3>
+
+                <ul>
+                    <li>Phillips-head screwdriver</li>
+                    <li>Thermal paste if not pre-applied</li>
+                    <li>Cable ties</li>
+                    <li>Clean, spacious workspace</li>
+                    <li>Motherboard instruction manual</li>
+                    <li>USB drive with an operating system installer</li>
+                </ul>
+
+                <p>
+                    Verify component compatibility before purchasing
+                    your parts. Check the CPU socket, RAM generation,
+                    power requirements and case clearance.
+                </p>
+
+            </div>
+
+            <!-- Annotated Diagram -->
+            <div class="diagram text-center mt-5">
+
+                <h3>Understanding Your Motherboard</h3>
+
+                <img src="images/motherboard-diagram.png"
+                    class="img-fluid"
+                    alt="Annotated motherboard showing major connectors and slots">
+
+            </div>
+
+        </section>
+
+        <!-- Tutorial Section -->
+        <section id="tutorial" class="container py-5">
+
+            <h2>Step-by-Step Building Guide</h2>
+
+            <p>
+                Follow these ten steps to assemble your gaming PC.
+                Select each step to reveal its instructions.
+            </p>
+
+            <div class="tutorial-steps">
+
+                <!-- Step 1 -->
+                <details>
+                    <summary>01 — Prepare Your Workspace</summary>
+
+                    <p>
+                        Find a clean, spacious surface away from
+                        liquids and carpeting. Keep your power supply
+                        unplugged during assembly.
+                    </p>
+
+                    <p>
+                        Organize your components and screws.
+                        Consult your manuals and take precautions
+                        against static electricity.
+                    </p>
+                </details>
+
+                <!-- Step 2 -->
+                <details>
+                    <summary>02 — Install the CPU</summary>
+
+                    <ol>
+                        <li>Place the motherboard on its cardboard box.</li>
+                        <li>Open the CPU socket retention mechanism.</li>
+                        <li>Align the CPU's triangle with the socket marker.</li>
+                        <li>Gently lower the CPU into the socket.</li>
+                        <li>Secure the retention mechanism.</li>
+                    </ol>
+
+                    <p>Never force the processor into the socket.</p>
+
+                    <img src="images/cpu-installation.png"
+                        class="img-fluid"
+                        alt="CPU alignment and installation illustration">
+                </details>
+
+                <!-- Step 3 -->
+                <details>
+                    <summary>03 — Install the RAM</summary>
+
+                    <ol>
+                        <li>Locate the motherboard's memory slots.</li>
+                        <li>Check the recommended slots in your manual.</li>
+                        <li>Open the retaining clips.</li>
+                        <li>Align the notch on the RAM stick.</li>
+                        <li>Press evenly until the RAM locks into place.</li>
+                    </ol>
+
+                    <img src="images/ram-installation.png"
+                        class="img-fluid"
+                        alt="RAM installation illustration">
+                </details>
+
+                <!-- Step 4 -->
+                <details>
+                    <summary>04 — Install the M.2 SSD</summary>
+
+                    <ol>
+                        <li>Locate a compatible M.2 slot.</li>
+                        <li>Remove the heatsink if present.</li>
+                        <li>Insert the SSD at a slight angle.</li>
+                        <li>Lower and secure it using the screw or latch.</li>
+                        <li>Remove any thermal pad film and reinstall the heatsink.</li>
+                    </ol>
+                </details>
+
+                <!-- Step 5 -->
+                <details>
+                    <summary>05 — Install the CPU Cooler</summary>
+
+                    <ol>
+                        <li>Install the appropriate mounting brackets.</li>
+                        <li>Remove any protective film from the cooler base.</li>
+                        <li>Apply thermal paste if it is not pre-applied.</li>
+                        <li>Mount the cooler following its instructions.</li>
+                        <li>Connect the fan to the CPU_FAN header.</li>
+                    </ol>
+                </details>
+
+                <!-- Step 6 -->
+                <details>
+                    <summary>06 — Mount the Motherboard</summary>
+
+                    <ol>
+                        <li>Remove the case's side panels.</li>
+                        <li>Verify the motherboard standoff positions.</li>
+                        <li>Install the I/O shield if it is separate.</li>
+                        <li>Align the motherboard with the standoffs.</li>
+                        <li>Secure it using the appropriate screws.</li>
+                    </ol>
+                </details>
+
+                <!-- Step 7 -->
+                <details>
+                    <summary>07 — Install the Power Supply</summary>
+
+                    <ol>
+                        <li>Locate the power supply compartment.</li>
+                        <li>Position the fan toward an available air vent.</li>
+                        <li>Secure the power supply with screws.</li>
+                        <li>Route the motherboard and CPU power cables.</li>
+                    </ol>
+
+                    <p>
+                        Only use modular cables approved for your
+                        specific power supply model.
+                    </p>
+                </details>
+
+                <!-- Step 8 -->
+                <details>
+                    <summary>08 — Install the Graphics Card</summary>
+
+                    <ol>
+                        <li>Locate the primary PCIe x16 slot.</li>
+                        <li>Remove the necessary rear expansion covers.</li>
+                        <li>Open the PCIe retention latch.</li>
+                        <li>Insert the graphics card until secured.</li>
+                        <li>Screw the card into the case.</li>
+                        <li>Fully connect its required power cables.</li>
+                    </ol>
+
+                    <img src="images/gpu-installation.png"
+                        class="img-fluid"
+                        alt="Graphics card installation illustration">
+                </details>
+
+                <!-- Step 9 -->
+                <details>
+                    <summary>09 — Connect the Cables</summary>
+
+                    <ul>
+                        <li>24-pin motherboard power cable</li>
+                        <li>CPU power cable</li>
+                        <li>Graphics card power cables</li>
+                        <li>Front panel power and reset connectors</li>
+                        <li>USB and audio connectors</li>
+                        <li>Case fan connectors</li>
+                    </ul>
+
+                    <p>
+                        Refer to your motherboard manual for the
+                        correct connector locations. Keep cables
+                        clear of spinning fans.
+                    </p>
+                </details>
+
+                <!-- Step 10 -->
+                <details>
+                    <summary>10 — First Boot and Windows Installation</summary>
+
+                    <ol>
+                        <li>Double-check all connections.</li>
+                        <li>Connect your monitor to the graphics card.</li>
+                        <li>Connect your keyboard and mouse.</li>
+                        <li>Plug in the power supply and switch it on.</li>
+                        <li>Press the computer's power button.</li>
+                        <li>Enter the BIOS using Delete or F2 if supported.</li>
+                        <li>Verify your CPU, RAM and storage are detected.</li>
+                        <li>Boot from your Windows installation USB.</li>
+                        <li>Follow the operating system installation instructions.</li>
+                        <li>Install the appropriate hardware drivers.</li>
+                    </ol>
+
+                    <p>Congratulations! Your gaming PC is assembled.</p>
+                </details>
+
+            </div>
+
+            <!-- Original Instructional Video -->
+            <div class="video-section mt-5 text-center">
+
+                <h3>Video Tutorial: Installing RAM</h3>
+
+                <video controls preload="metadata" width="800"
+                    class="img-fluid">
+
+                    <source src="videos/ram-tutorial.mp4"
+                        type="video/mp4">
+
+                    Your browser does not support HTML video.
+
+                </video>
+
+            </div>
+
+        </section>
+
+        <!-- Practice Section -->
+        <section id="practice" class="container py-5">
+
+            <h2>Test Your Knowledge</h2>
+
+            <p>
+                Complete this short quiz to see how much you
+                have learned about building a gaming PC.
+            </p>
+
+            <div class="quiz-container">
+
+                <form id="quiz-form">
+
+                    <div id="quiz-questions"></div>
+
+                    <button type="submit" class="btn btn-primary">
+                        Submit Answers
+                    </button>
+
+                    <button type="button" id="reset-quiz"
+                        class="btn btn-outline-light">
+                        Try Again
+                    </button>
+
+                </form>
+
+                <div id="quiz-result" aria-live="polite"></div>
+
+            </div>
+
+            <!-- Interactive Checklist -->
+            <div class="checklist-container mt-5">
+
+                <h3>PC Building Checklist</h3>
+
+                <p>Track your progress as you complete your build.</p>
+
+                <div class="progress mb-3">
+
+                    <div id="progress-bar"
+                        class="progress-bar"
+                        style="width: 0%">
+                        0%
+                    </div>
+
+                </div>
+
+                <label>
+                    <input type="checkbox" class="build-check">
+                    Workspace prepared
+                </label>
+
+                <label>
+                    <input type="checkbox" class="build-check">
+                    CPU installed
+                </label>
+
+                <label>
+                    <input type="checkbox" class="build-check">
+                    RAM installed
+                </label>
+
+                <label>
+                    <input type="checkbox" class="build-check">
+                    SSD installed
+                </label>
+
+                <label>
+                    <input type="checkbox" class="build-check">
+                    CPU cooler installed
+                </label>
+
+                <label>
+                    <input type="checkbox" class="build-check">
+                    Motherboard mounted
+                </label>
+
+                <label>
+                    <input type="checkbox" class="build-check">
+                    Power supply installed
+                </label>
+
+                <label>
+                    <input type="checkbox" class="build-check">
+                    Graphics card installed
+                </label>
+
+                <label>
+                    <input type="checkbox" class="build-check">
+                    All cables connected
+                </label>
+
+                <label>
+                    <input type="checkbox" class="build-check">
+                    First boot completed
+                </label>
+
+            </div>
+
+        </section>
+
+        <!-- Tips and Resources -->
+        <section id="resources" class="container py-5">
+
+            <h2>Tips & Resources</h2>
+
+            <div class="row g-4">
+
+                <div class="col-md-6">
+
+                    <div class="resource-card">
+
+                        <h3>Common Mistakes</h3>
+
+                        <ul>
+                            <li>Purchasing incompatible components.</li>
+                            <li>Forgetting to remove cooler protective film.</li>
+                            <li>Installing RAM in incorrect slots.</li>
+                            <li>Forgetting the CPU power cable.</li>
+                            <li>Connecting the monitor to the wrong port.</li>
+                            <li>Mixing incompatible PSU cables.</li>
+                        </ul>
+
+                    </div>
+
+                </div>
+
+                <div class="col-md-6">
+
+                    <div class="resource-card">
+
+                        <h3>Helpful Websites</h3>
+
+                        <ul>
+
+                            <li>
+                                <a href="https://pcpartpicker.com/"
+                                    target="_blank" rel="noopener">
+                                    PCPartPicker
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="https://www.tomshardware.com/"
+                                    target="_blank" rel="noopener">
+                                    Tom's Hardware
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="https://www.youtube.com/@GamersNexus"
+                                    target="_blank" rel="noopener">
+                                    Gamers Nexus
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="https://www.youtube.com/@Jayztwocents"
+                                    target="_blank" rel="noopener">
+                                    JayzTwoCents
+                                </a>
+                            </li>
+
+                        </ul>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="text-center py-4">
+
+        <h3>BuildReady</h3>
+
+        <p>Build with confidence. Game without limits.</p>
+
+        <p>Created by Pius Okobi | 2026</p>
+
+    </footer>
+
+    <!-- Bootstrap JavaScript -->
+    <script src="bootstrap/bootstrap.bundle.min.js"></script>
+
+    <!-- Custom JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>

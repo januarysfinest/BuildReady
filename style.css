@@ -1,0 +1,911 @@
+/* ========================================
+   GLOBAL WEBSITE SETTINGS
+======================================== */
+
+:root {
+    --background: #080d19;
+    --secondary: #101827;
+    --card: #131e30;
+    --accent: #008cff;
+    --accent-light: #55b5ff;
+    --text: #ffffff;
+    --muted: #a8b6cc;
+    --border: #24344d;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+body {
+    background-color: var(--background);
+    color: var(--text);
+    font-family: "Segoe UI", Arial, sans-serif;
+    line-height: 1.7;
+}
+
+p {
+    color: var(--muted);
+    font-size: 17px;
+}
+
+h1, h2, h3 {
+    font-weight: 700;
+    color: var(--text);
+}
+
+h2 {
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+h2::after {
+    content: "";
+    display: block;
+    width: 65px;
+    height: 4px;
+    background: var(--accent);
+    margin-top: 12px;
+    border-radius: 10px;
+}
+
+h3 {
+    font-size: 23px;
+    margin-bottom: 15px;
+}
+
+a {
+    color: var(--accent-light);
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+a:hover {
+    color: white;
+}
+
+ul, ol {
+    padding-left: 24px;
+}
+
+li {
+    margin-bottom: 12px;
+    color: var(--muted);
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+section {
+    margin-bottom: 40px;
+}
+
+
+/* ========================================
+   NAVIGATION BAR
+======================================== */
+
+.navbar {
+    background: rgba(8, 13, 25, 0.96);
+    backdrop-filter: blur(15px);
+    border-bottom: 1px solid var(--border);
+    padding: 18px 0;
+    z-index: 1000;
+}
+
+.navbar-brand {
+    font-size: 28px;
+    font-weight: 800;
+    color: var(--accent-light) !important;
+    letter-spacing: -1px;
+}
+
+.navbar-brand::before {
+    content: "";
+    display: inline-block;
+    width: 12px;
+    height: 12px;
+    background: var(--accent);
+    border-radius: 3px;
+    margin-right: 10px;
+    box-shadow: 0 0 15px var(--accent);
+}
+
+.navbar-nav {
+    gap: 20px;
+}
+
+.navbar-nav li {
+    margin-bottom: 0;
+}
+
+.nav-link {
+    color: #c4cfe0 !important;
+    font-weight: 500;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.nav-link:hover {
+    color: var(--accent-light) !important;
+}
+
+.navbar-toggler {
+    border: 1px solid var(--border);
+}
+
+
+/* ========================================
+   HOME / HERO SECTION
+======================================== */
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+
+    background:
+        radial-gradient(
+            ellipse at 50% 40%,
+            rgba(0, 140, 255, 0.19),
+            transparent 65%
+        ),
+        linear-gradient(
+            180deg,
+            #0b1222,
+            #080d19
+        );
+
+    border-bottom: 1px solid var(--border);
+}
+
+/* Decorative background grid */
+
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+
+    background-image:
+        linear-gradient(
+            rgba(255, 255, 255, 0.025) 1px,
+            transparent 1px
+        ),
+        linear-gradient(
+            90deg,
+            rgba(255, 255, 255, 0.025) 1px,
+            transparent 1px
+        );
+
+    background-size: 55px 55px;
+    pointer-events: none;
+}
+
+.hero .container {
+    position: relative;
+    z-index: 1;
+    animation: fadeUp 0.9s ease;
+}
+
+.hero-label {
+    color: var(--accent-light);
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 4px;
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    font-size: clamp(42px, 6vw, 82px);
+    font-weight: 800;
+    letter-spacing: -2px;
+    line-height: 1.1;
+    max-width: 1200px;    margin: 0 auto 25px;
+
+    background: linear-gradient(
+        120deg,
+        #ffffff,
+        #a8d9ff,
+        #008cff
+    );
+
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.hero p:not(.hero-label) {
+    max-width: 650px;
+    margin: 0 auto 35px;
+    font-size: 20px;
+    line-height: 1.8;
+}
+
+
+/* ========================================
+   BUTTONS
+======================================== */
+
+.btn {
+    padding: 14px 28px;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: 600;
+    margin: 5px;
+    transition: all 0.3s ease;
+}
+
+.btn-primary {
+    background: #006dcc;
+    border: 1px solid #008cff;
+    color: white;
+    box-shadow: 0 0 20px rgba(0, 140, 255, 0.2);
+}
+
+.btn-primary:hover {
+    background: #005fb5;
+    border-color: var(--accent-light);
+    transform: translateY(-3px);
+    box-shadow: 0 0 30px rgba(0, 140, 255, 0.45);
+}
+
+.btn-outline-light {
+    border: 1px solid #476080;
+    color: white;
+    background: transparent;
+}
+
+.btn-outline-light:hover {
+    background: #172c45;
+    border-color: var(--accent-light);
+    color: white;
+    transform: translateY(-3px);
+}
+
+
+/* ========================================
+   GETTING STARTED
+======================================== */
+
+#getting-started > p {
+    max-width: 750px;
+    margin-bottom: 35px;
+}
+
+.component-card {
+    background: linear-gradient(
+        145deg,
+        #152238,
+        #101827
+    );
+
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 28px;
+    height: 100%;
+    transition: all 0.3s ease;
+}
+
+.component-card:hover {
+    transform: translateY(-7px);
+    border-color: var(--accent);
+
+    box-shadow:
+        0 10px 30px rgba(0, 140, 255, 0.14);
+}
+
+.component-card h3 {
+    color: var(--accent-light);
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+.component-card p {
+    font-size: 16px;
+    margin-bottom: 0;
+}
+
+
+/* ========================================
+   TOOLS AND PREPARATION
+======================================== */
+
+.tools-box {
+    background: var(--secondary);
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--accent);
+    padding: 35px;
+    border-radius: 15px;
+}
+
+.tools-box h3 {
+    color: var(--accent-light);
+}
+
+.tools-box li::marker {
+    color: var(--accent);
+}
+
+.tools-box p {
+    margin-bottom: 0;
+}
+
+
+/* ========================================
+   MOTHERBOARD DIAGRAM
+======================================== */
+
+.diagram {
+    background: var(--secondary);
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    padding: 35px;
+}
+
+.diagram h3 {
+    margin-bottom: 25px;
+}
+
+.diagram img {
+    width: 100%;
+    max-width: 850px;
+    border-radius: 12px;
+}
+
+
+/* ========================================
+   TUTORIAL SECTION
+======================================== */
+
+#tutorial > p {
+    margin-bottom: 35px;
+}
+
+.tutorial-steps {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+details {
+    background: var(--secondary);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 22px 28px;
+    transition: all 0.3s ease;
+}
+
+details:hover {
+    border-color: var(--accent);
+}
+
+details[open] {
+    border-color: var(--accent);
+    background: #121f33;
+    box-shadow: 0 5px 25px rgba(0, 140, 255, 0.08);
+}
+
+summary {
+    cursor: pointer;
+    font-size: 19px;
+    font-weight: 600;
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    transition: 0.3s;
+}
+
+summary::-webkit-details-marker {
+    display: none;
+}
+
+summary::after {
+    content: "+";
+    color: var(--accent-light);
+    font-size: 28px;
+    font-weight: 400;
+}
+
+details[open] summary::after {
+    content: "−";
+}
+
+details[open] summary {
+    color: var(--accent-light);
+    margin-bottom: 20px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid var(--border);
+}
+
+details li {
+    margin-bottom: 12px;
+}
+
+details li::marker {
+    color: var(--accent-light);
+    font-weight: bold;
+}
+
+details img {
+    display: block;
+    width: 100%;
+    max-width: 650px;
+    margin: 25px auto;
+    border-radius: 12px;
+}
+
+
+/* ========================================
+   VIDEO SECTION
+======================================== */
+
+.video-section {
+    background: var(--secondary);
+    padding: 35px;
+    border: 1px solid var(--border);
+    border-radius: 18px;
+}
+
+.video-section h3 {
+    margin-bottom: 25px;
+}
+
+video {
+    width: 100%;
+    max-width: 850px;
+    border-radius: 12px;
+    background: black;
+    border: 1px solid var(--border);
+}
+
+
+/* ========================================
+   INTERACTIVE QUIZ
+======================================== */
+
+.quiz-container {
+    background: var(--secondary);
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    padding: 35px;
+    margin-top: 30px;
+}
+
+.question {
+    padding-bottom: 25px;
+    margin-bottom: 30px;
+    border-bottom: 1px solid var(--border);
+}
+
+.question h3 {
+    font-size: 19px;
+    margin-bottom: 18px;
+}
+
+.question label {
+    display: block;
+    background: var(--card);
+    padding: 15px 20px;
+    margin-bottom: 10px;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    cursor: pointer;
+    color: #d6dfed;
+    transition: 0.25s;
+}
+
+.question label:hover {
+    border-color: var(--accent);
+    background: #182d47;
+}
+
+.question label:has(input:checked) {
+    border-color: var(--accent);
+    background: rgba(0, 140, 255, 0.15);
+}
+
+input[type="radio"] {
+    accent-color: var(--accent);
+    margin-right: 12px;
+    width: 17px;
+    height: 17px;
+    cursor: pointer;
+}
+
+#quiz-result {
+    font-size: 20px;
+    margin-top: 25px;
+    font-weight: 600;
+}
+
+.correct {
+    color: #46e6a0;
+}
+
+.incorrect {
+    color: #ff7777;
+}
+
+.feedback {
+    margin-top: 12px;
+    font-size: 16px;
+}
+
+
+/* ========================================
+   INTERACTIVE BUILD CHECKLIST
+======================================== */
+
+.checklist-container {
+    background: var(--secondary);
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    padding: 35px;
+}
+
+.checklist-container label {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background: var(--card);
+    padding: 16px 20px;
+    margin-bottom: 10px;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+.checklist-container label:hover {
+    border-color: var(--accent);
+}
+
+.checklist-container label:has(input:checked) {
+    color: #46e6a0;
+    border-color: #238a63;
+    background: rgba(70, 230, 160, 0.07);
+}
+
+.build-check {
+    width: 20px;
+    height: 20px;
+    accent-color: #28c987;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+.progress {
+    background-color: #24344d;
+    height: 22px;
+    border-radius: 20px;
+    overflow: hidden;
+    margin-top: 25px;
+}
+
+.progress-bar {
+    background: linear-gradient(
+        90deg,
+        #006dcc,
+        #008cff
+    );
+
+    color: white;
+    font-weight: bold;
+    font-size: 13px;
+    transition: width 0.5s ease;
+}
+
+
+/* ========================================
+   TIPS AND RESOURCES
+======================================== */
+
+.resource-card {
+    background: var(--secondary);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 30px;
+    height: 100%;
+    transition: all 0.3s ease;
+}
+
+.resource-card:hover {
+    border-color: var(--accent);
+}
+
+.resource-card h3 {
+    color: var(--accent-light);
+}
+
+.resource-card li::marker {
+    color: var(--accent);
+}
+
+.resource-card a {
+    font-weight: 500;
+}
+
+.resource-card a:hover {
+    text-decoration: underline;
+}
+
+
+/* ========================================
+   FOOTER
+======================================== */
+
+footer {
+    background: #060a13;
+    border-top: 1px solid var(--border);
+    margin-top: 70px;
+}
+
+footer h3 {
+    color: var(--accent-light);
+    font-size: 26px;
+    font-weight: 800;
+}
+
+footer p {
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+
+/* ========================================
+   ANIMATIONS
+======================================== */
+
+@keyframes fadeUp {
+
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+
+/* ========================================
+   MOBILE RESPONSIVENESS
+======================================== */
+
+@media (max-width: 768px) {
+
+    .hero {
+        min-height: 75vh;
+        padding: 80px 15px;
+    }
+
+    .hero h1 {
+        font-size: 44px;
+        letter-spacing: -1px;
+    }
+
+    .hero p:not(.hero-label) {
+        font-size: 17px;
+    }
+
+    .hero-label {
+        font-size: 12px;
+        letter-spacing: 2px;
+    }
+
+    h2 {
+        font-size: 29px;
+    }
+
+    h3 {
+        font-size: 21px;
+    }
+
+    .navbar-nav {
+        padding: 20px 0;
+        gap: 10px;
+    }
+
+    .btn {
+        padding: 12px 20px;
+        font-size: 15px;
+    }
+
+    .component-card {
+        padding: 22px;
+    }
+
+    details {
+        padding: 18px;
+    }
+
+    summary {
+        font-size: 16px;
+    }
+
+    .quiz-container,
+    .checklist-container,
+    .tools-box,
+    .diagram,
+    .video-section,
+    .resource-card {
+        padding: 20px;
+    }
+
+    section {
+        margin-bottom: 20px;
+    }
+
+}
+
+
+/* ========================================
+   ACCESSIBILITY
+======================================== */
+
+:focus-visible {
+    outline: 3px solid var(--accent-light);
+    outline-offset: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        animation: none !important;
+        transition: none !important;
+        scroll-behavior: auto !important;
+    }
+
+}
+/* ========================================
+   QUIZ RESULT DISPLAY
+======================================== */
+
+.result-box {
+    background: linear-gradient(
+        145deg,
+        #152b46,
+        #101827
+    );
+
+    border: 1px solid #008cff;
+    border-radius: 16px;
+    padding: 30px;
+    margin-top: 25px;
+    text-align: center;
+
+    animation: fadeUp 0.5s ease;
+}
+
+.result-box h2 {
+    color: #55b5ff;
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.result-box h2::after {
+    display: none;
+}
+
+.result-box h3 {
+    color: white;
+}
+
+.result-box p {
+    margin-bottom: 8px;
+}
+
+.feedback:not(:empty) {
+    padding: 15px;
+    border-radius: 10px;
+    margin-top: 15px;
+    line-height: 1.7;
+}
+
+.feedback.correct {
+    background-color: rgba(70, 230, 160, 0.08);
+    border-left: 4px solid #46e6a0;
+}
+
+.feedback.incorrect {
+    background-color: rgba(255, 119, 119, 0.08);
+    border-left: 4px solid #ff7777;
+}
+/* ========================================
+   BUILDREADY LOGO
+======================================== */
+
+.navbar-brand::before {
+    content: "";
+    display: inline-block;
+    width: 40px;
+    height: 40px;
+    background: url("icons/logo.png") center / contain no-repeat;
+    border-radius: 8px;
+    vertical-align: middle;
+    margin-right: 10px;
+    box-shadow: none;
+}
+
+
+/* ========================================
+   COMPONENT ICONS
+======================================== */
+
+.component-card h3::before {
+    content: "";
+    display: block;
+    width: 50px;
+    height: 50px;
+    margin-bottom: 15px;
+    background-position: center;
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+
+/* CPU */
+
+#getting-started .row > div:nth-child(1) .component-card h3::before {
+    background-image: url("icons/cpu.svg");
+}
+
+/* GPU */
+
+#getting-started .row > div:nth-child(2) .component-card h3::before {
+    background-image: url("icons/gpu.svg");
+}
+
+/* Motherboard */
+
+#getting-started .row > div:nth-child(3) .component-card h3::before {
+    background-image: url("icons/motherboard.svg");
+}
+
+/* RAM */
+
+#getting-started .row > div:nth-child(4) .component-card h3::before {
+    background-image: url("icons/ram.svg");
+}
+
+/* SSD */
+
+#getting-started .row > div:nth-child(5) .component-card h3::before {
+    background-image: url("icons/ssd.svg");
+}
+
+/* Power Supply */
+
+#getting-started .row > div:nth-child(6) .component-card h3::before {
+    background-image: url("icons/psu.svg");
+}
+
+/* PC Case */
+
+#getting-started .row > div:nth-child(7) .component-card h3::before {
+    background-image: url("icons/case.svg");
+}
+
+/* CPU Cooler */
+
+#getting-started .row > div:nth-child(8) .component-card h3::before {
+    background-image: url("icons/cooler.svg");
+}
